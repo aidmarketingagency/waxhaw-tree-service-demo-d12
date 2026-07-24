@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aidmarketingagency.github.io/waxhaw-tree-service-demo-d12/sitemap.xml
